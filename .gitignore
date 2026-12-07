@@ -1,0 +1,10 @@
+# Local dependencies and OS files
+.DS_Store
+node_modules/
+
+# Netlify
+.netlify/
+
+# Never commit real secrets
+.env
+.env.*
